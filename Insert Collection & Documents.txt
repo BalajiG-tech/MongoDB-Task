@@ -1,0 +1,135 @@
+﻿users :
+db.users.insertMany([
+    { "id": 1, "name": "Arjun",      "email": "arjun.kumar@gmail.com",     "batch": "DS10" },
+    { "id": 2, "name": "Lakshmi",    "email": "lakshmi.r@gmail.com",       "batch": "DS10" },
+    { "id": 3, "name": "Faizal",     "email": "faizal.siddiq@gmail.com",   "batch": "DS10" },
+    { "id": 4, "name": "Geetha",     "email": "geetha.menon@gmail.com",    "batch": "DS10" },
+    { "id": 5, "name": "Rahul",      "email": "rahul.patil@gmail.com",     "batch": "DS10" },
+    { "id": 6, "name": "Jessica",    "email": "jessica.dias@gmail.com",    "batch": "DS10" },
+    { "id": 7, "name": "Sundar",     "email": "sundar.v@gmail.com",        "batch": "DS10" },
+    { "id": 8, "name": "Nikita",     "email": "nikita.shah@gmail.com",     "batch": "DS10" },
+    { "id": 9, "name": "Karan",      "email": "karan.mehta@gmail.com",     "batch": "DS10" },
+    { "id": 10,"name": "Tara",       "email": "tara.chatterjee@gmail.com", "batch": "DS10" }
+]);
+
+
+codekata :
+
+
+db.codekata.insertMany([
+    { "user_id": 1, "problemResolved": 34 },
+    { "user_id": 2, "problemResolved": 67 },
+    { "user_id": 3, "problemResolved": 25 },
+    { "user_id": 4, "problemResolved": 73 },
+    { "user_id": 5, "problemResolved": 56 },
+    { "user_id": 6, "problemResolved": 89 },
+    { "user_id": 7, "problemresolved": 11 },
+    { "user_id": 8, "problemResolved": 100 },
+    { "user_id": 9, "problemResolved": 47 },
+    { "user_id": 10, "problemresolved": 62 }
+]);
+
+
+
+
+
+
+attendance :
+
+
+db.attendance.insertMany([
+    { "user_id": 1, "date": ISODate("2020-10-05"), "status": "present" },
+    { "user_id": 2, "date": ISODate("2020-10-12"), "status": "present" },
+    { "user_id": 3, "date": ISODate("2020-10-19"), "status": "absent" },
+    { "user_id": 4, "date": ISODate("2020-10-26"), "status": "present" },
+    { "user_id": 5, "date": ISODate("2020-11-02"), "status": "absent" },
+    { "user_id": 6, "date": ISODate("2020-11-09"), "status": "present" },
+    { "user_id": 7, "date": ISODate("2020-11-16"), "status": "absent" },
+    { "user_id": 8, "date": ISODate("2020-11-23"), "status": "present" },
+    { "user_id": 9, "date": ISODate("2020-11-30"), "status": "present" },
+    { "user_id": 10, "date": ISODate("2020-10-19"), "status": "absent" }
+]);
+
+
+topics: 
+
+
+db.topics.insertMany([
+    { "id": 1, "topic_name": "JavaScript Basics", "date": ISODate("2020-10-03") },
+    { "id": 2, "topic_name": "Node.js",           "date": ISODate("2020-10-15") },
+    { "id": 3, "topic_name": "Express.js",        "date": ISODate("2020-10-21") },
+    { "id": 4, "topic_name": "MongoDB",           "date": ISODate("2020-10-29") },
+    { "id": 5, "topic_name": "APIs",              "date": ISODate("2020-10-31") },
+    { "id": 6, "topic_name": "React and Router",  "date": ISODate("2020-11-04") },
+    { "id": 7, "topic_name": "Redux",             "date": ISODate("2020-11-10") },
+    { "id": 8, "topic_name": "HTML & CSS",        "date": ISODate("2020-11-15") },
+    { "id": 9, "topic_name": "Authentication",    "date": ISODate("2020-11-24") },
+    { "id": 10,"topic_name": "Deployment",        "date": ISODate("2020-11-28") }
+]);
+
+
+tasks:
+
+
+db.tasks.insertMany([
+    { "topic_id": 1, "user_id": 1, "task_name": "Javascript task", "submitted": true,  "date": ISODate("2020-10-03") },
+    { "topic_id": 2, "user_id": 2, "task_name": "Node task",       "submitted": false, "date": ISODate("2020-10-15") },
+    { "topic_id": 3, "user_id": 3, "task_name": "Express task",    "submitted": true,  "date": ISODate("2020-10-29") },
+    { "topic_id": 4, "user_id": 4, "task_name": "MongoDB task",    "submitted": false, "date": ISODate("2020-11-02") },
+    { "topic_id": 5, "user_id": 5, "task_name": "APIs task",       "submitted": true,  "date": ISODate("2020-11-08") },
+    { "topic_id": 6, "user_id": 6, "task_name": "React task",      "submitted": true,  "date": ISODate("2020-11-14") },
+    { "topic_id": 7, "user_id": 7, "task_name": "Redux task",      "submitted": false, "date": ISODate("2020-11-17") },
+    { "topic_id": 8, "user_id": 8, "task_name": "HTML task",       "submitted": true,  "date": ISODate("2020-11-20") },
+    { "topic_id": 9, "user_id": 9, "task_name": "Authentication task","submitted": false, "date": ISODate("2020-10-24") },
+    { "topic_id": 10,"user_id":10, "task_name": "Deployment task", "submitted": true,  "date": ISODate("2020-11-28") }
+]);  
+
+
+company_drives :
+db.company_drives.insertMany([
+   {
+       "company": "Google",
+       "date": ISODate("2020-10-25"),
+       "students_appeared": [
+           1,
+           2
+       ]
+   },
+   {
+       "company": "Amazon",
+       "date": ISODate("2020-10-18"),
+       "students_appeared": [
+           3
+       ]
+   },
+   {
+       "company": "Microsoft",
+       "date": ISODate("2020-11-02"),
+       "students_appeared": []
+   },
+   {
+       "company": "Facebook",
+       "date": ISODate("2020-10-30"),
+       "students_appeared": [
+           4,
+           5
+       ]
+   },
+   {
+       "company": "Apple",
+       "date": ISODate("2020-11-05"),
+       "students_appeared": [
+           6
+       ]
+   }
+]);
+mentors :
+db.mentors.insertMany([
+    { "id": 11, "name": "Vasanth", "mentees": [1, 2] },
+    { "id": 12, "name": "Mohan", "mentees": [3, 4] },
+    { "id": 13, "name": "Selvi", "mentees": [] },
+    { "id": 14, "name": "Raja", "mentees": [5, 6] },
+    { "id": 15, "name": "Priya", "mentees": [7] },
+    { "id": 16, "name": "Naveen", "mentees": [] },
+    { "id": 17, "name": "Divya", "mentees": [8, 9] }
+]);
